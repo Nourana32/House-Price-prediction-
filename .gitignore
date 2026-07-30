@@ -1,0 +1,22 @@
+backend/models/*.pkl
+backend/models/locations.json
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+
+# Env files
+.env
+*.log
+
+# Raw dataset (large - download via README instructions instead)
+notebooks/data/
+*.csv
+
+# OS
+.DS_Store
+
